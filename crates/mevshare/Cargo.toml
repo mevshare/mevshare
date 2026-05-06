@@ -16,7 +16,7 @@ description.workspace = true
 alloy = { workspace = true, features = ["rpc-types-mev"] }
 bon = { workspace = true }
 eventsource-stream = { workspace = true }
-futures = { workspace = true }
+futures = { workspace = true, features = ["std"] }
 pin-project = { workspace = true }
 reqwest = { workspace = true, features = ["stream", "json", "rustls"] }
 serde_json = { workspace = true }
