@@ -13,3 +13,12 @@ categories.workspace = true
 description.workspace = true
 
 [dependencies]
+alloy = { workspace = true, features = ["rpc-types-mev"] }
+bon = { workspace = true }
+eventsource-stream = { workspace = true }
+futures = { workspace = true }
+pin-project = { workspace = true }
+reqwest = { workspace = true, features = ["stream", "json", "rustls"] }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true, features = ["attributes"] }

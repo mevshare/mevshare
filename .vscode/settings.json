@@ -1,6 +1,13 @@
 {
     "cSpell.words": [
+        "eventsource",
         "flashbots",
-        "mevshare"
+        "keepalive",
+        "mevshare",
+        "println",
+        "reqwest",
+        "rustls",
+        "serde",
+        "thiserror"
     ]
 }

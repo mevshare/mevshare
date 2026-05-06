@@ -1,3 +1,8 @@
-pub fn hello_world() -> String {
-    "Hello, world!".into()
-}
+pub mod client;
+pub mod error;
+pub mod subscription;
+
+pub use alloy::rpc::types::mev::mevshare::Event;
+pub use client::Client;
+pub use error::Error;
+pub use subscription::{EventStream, Subscription};
