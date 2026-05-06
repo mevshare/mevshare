@@ -99,7 +99,8 @@ impl Client {
             .header("Cache-Control", "no-cache")
             .header("User-Agent", &self.user_agent)
             .send()
-            .await?;
+            .await?
+            .error_for_status()?;
 
         debug!(status = %response.status(), "connected successfully");
 
